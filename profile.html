@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AchieveHub - Profile</title>
+    <link rel="stylesheet" href="profile.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="navbar-left">
+            <a href="main.html" class="logo" aria-label="AchieveHub Home">
+                <svg width="32" height="32" viewBox="0 0 576 512" fill="white" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true" focusable="false">
+                    <rect x="0" y="0" width="32" height="32" fill="#0561FE" rx="6" />
+                    <path
+                        d="M552 64h-56V40c0-13.3-10.7-24-24-24h-88c-13.3 0-24 10.7-24 24v24H216V40c0-13.3-10.7-24-24-24h-88c-13.3 0-24 10.7-24 24v24H16c-8.8 0-16 7.2-16 16v48c0 53 32 98.9 79.4 116.5C79.2 256.7 88.2 267.3 90 279.3l11.1 84.6c0 .6 0 1.1.1 1.6l-59.5 63.4c-6 6.4-1.7 17.1 7.1 17.1h167.8v8c-10.4 6.7-17.4 18.7-17.4 32.5 0 22 20.8 40 46.5 40h33c25.7 0 46.5-18 46.5-40 0-13.8-7-25.8-17.4-32.5v-8h167.8c8.8 0 13.1-10.7 7.1-17.1L451.9 366.6c.1-.5.1-1.1.1-1.6l11.1-84.6c1.8-12 10.8-22.6 22.6-30.5 47.5-17.6 79.4-63.4 79.4-116.5V80c0-8.8-7.2-16-16-16zm-88-16h40v40h-40V48zM100 165.4C68 150.5 48 117.6 48 80h40v40c0 13.3 10.7 24 24 24h40v21c-15.2 13.7-38.7 18.2-52 20.4zm172-25.5H288v39h-6c-30 0-41.9 40-41.9 40h-23.6c0-8 4.6-26.5 8.3-36.5h-34.2c-30 0-41.9 40-41.9 40H172c0-8 4.6-26.5 8.3-36.5h-34.2c-10.9 0-16.6 5.4-16.6 12.5s6.3 12.5 16.6 12.5h-16.1c-11.7 0-12.5 7.9-12.5 12.5v8.2h104v39h-11.2zM384 320h-192v-40h192v40zM275.1 456H112v-32h163.1c.1 0 .1 32 0 32zm149-40H288v-39h165v32z" />
+                </svg>
+                <span class="logo-text">AchieveHub</span>
+            </a>
+        </div>
+        <nav class="navbar-right" role="navigation" aria-label="Main Navigation">
+            <a href="main.html" class="nav-link" title="Feed">
+                <svg width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"
+                    viewBox="0 0 24 24">
+                    <path
+                        d="M3 13h2v-2H3v2zm4 0h14v-2H7v2zm0 4h10v-2H7v2zm-4 0h2v-2H3v2zm0-10v2h18V7H3zm4-4h10v2H7V3z" />
+                </svg> Kabar Harian
+            </a>
+            <a href="profile.html" class="nav-link active" title="Profile">
+                <svg width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"
+                    viewBox="0 0 512 512">
+                    <path
+                        d="M256 256A128 128 0 1 0 256 0a128 128 0 0 0 0 256zM256 288c-79.5 0-256 39.8-256 119v41a48 48 0 0 0 48 48h416a48 48 0 0 0 48-48v-41c0-79.3-176.5-119-256-119z" />
+                </svg> Profil
+            </a>
+            <button class="nav-link btn-signout" id="signout-btn" title="Sign Out" aria-label="Sign Out">
+                <svg width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"
+                    viewBox="0 0 512 512">
+                    <path d="M192 128v-64h128v64h-128zM192 384v64h128v-64h-128zM144 200h224v96H144z" />
+                </svg> Keluar
+            </button>
+        </nav>
+    </header>
+
+
+
+    <main class="main-content" role="main" tabindex="-1">
+        <section class="profile-section" aria-label="User Profile">
+            <!-- Profile Header -->
+            <header class="profile-header card">
+                <div class="profile-photo" aria-label="User profile photo" role="img" aria-live="polite" tabindex="0">
+                    <span class="avatar-initial" id="avatar-initial" aria-hidden="true">U</span>
+                    <img id="profile-photo" src="" alt="Profile Photo" style="display:none;" />
+                </div>
+
+                <!-- View Mode -->
+                <div class="profile-details-view" id="profile-view">
+                    <h1 id="profile-name">Nama Akun</h1>
+                    <p id="profile-school" class="profile-subtext" aria-live="polite">Sekolah mana nih 👀?</p>
+                    <p id="profile-bio" class="profile-subtext" aria-live="polite">Belum ada bio—isi yuk biar makin keren!</p>
+                    <button class="btn btn-secondary" id="edit-profile-btn" aria-label="Edit Profile">Edit
+                        Profile</button>
+                </div>
+            </header>
+
+            <!-- Edit Profile Modal -->
+            <dialog id="edit-profile-modal" aria-modal="true" aria-labelledby="modal-title">
+                <form method="dialog" class="modal-form" id="edit-profile-form">
+                    <h2 id="modal-title">Edit Profil</h2>
+
+                    <label for="edit-name-input">Nama Kamu?</label>
+                    <input type="text" id="edit-name-input" required aria-describedby="name-desc" />
+                    <small id="name-desc">Mau dipanggil siapa..?</small>
+
+                    <label for="edit-school-input">Asal Sekolah</label>
+                    <input type="text" id="edit-school-input" placeholder="Enter your school"
+                        aria-describedby="school-desc" />
+                    <small id="school-desc">YYuk isi sekolahmu, biar makin jelas profilmu.</small>
+
+                    <label for="edit-bio-input">Bio</label>
+                    <textarea id="edit-bio-input" rows="3" placeholder= "Ceritain sedikit tentang dirimu..."
+                        aria-describedby="bio-desc"></textarea>
+                    <small id="bio-desc">Biar yang baca makin kenal kamu.</small>
+
+                    <div class="modal-buttons">
+                        <button type="button" id="cancel-edit-btn" class="btn btn-cancel">Batal</button>
+                        <button type="submit" class="btn btn-primary">Simpan</button>
+                    </div>
+                </form>
+            </dialog>
+
+            <!-- Profile Completion and Skills Section Wrapper -->
+            <section class="profile-completion-section" aria-label="Profile Completion and Skills">
+
+                <!-- Profile Completion Card -->
+                <section class="completion-card" role="region" aria-labelledby="completion-header">
+                    <h2 id="completion-header">Kelengkapan Profilmu</h2>
+                    <p id="steps-text" class="steps-text">0 dari 5 langkah selesai</p>
+
+                    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+                        tabindex="0">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+
+                    <ul class="completion-items" id="completion-items" aria-live="polite">
+                        <li class="completion-item">
+                            <input type="checkbox" id="step-photo" disabled aria-describedby="step-photo-label" />
+                            <label for="step-photo" id="step-photo-label">Unggah foto biar makin kece</label>
+                        </li>
+                        <li class="completion-item">
+                            <input type="checkbox" id="step-school" disabled aria-describedby="step-school-label" />
+                            <label for="step-school" id="step-school-label">Isi asal sekolahmu</label>
+                        </li>
+                        <li class="completion-item">
+                            <input type="checkbox" id="step-skills" disabled aria-describedby="step-skills-label" />
+                            <label for="step-skills" id="step-skills-label">Tambahkan keahlianmu</label>
+                        </li>
+                        <li class="completion-item">
+                            <input type="checkbox" id="step-bio" disabled aria-describedby="step-bio-label" />
+                            <label for="step-bio" id="step-bio-label">Isi bio singkatmu</label>
+                        </li>
+                        <li class="completion-item">
+                            <input type="checkbox" id="step-achievement" disabled
+                                aria-describedby="step-achievement-label" />
+                            <label for="step-achievement" id="step-achievement-label">FTambahkan prestasi pertamamu</label>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Summary Cards -->
+                <section class="summary-cards" role="region" aria-label="Summary Cards">
+                    <article class="summary-card" tabindex="0">
+                        <div class="summary-icon icon-points" aria-hidden="true">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M12 21l-8-4V5l8-3 8 3v12l-8 4z" />
+                                <path d="M12 12l8-8m0 0l-8 8m8-8v8" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p>Total Poin</p>
+                            <p class="summary-number" id="total-points">0</p>
+                        </div>
+                    </article>
+
+                    <article class="summary-card" tabindex="0">
+                        <div class="summary-icon icon-achievements" aria-hidden="true">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p>Prestasi 🏆</p>
+                            <p class="summary-number" id="total-achievements">0</p>
+                        </div>
+                    </article>
+
+                    <article class="summary-card" tabindex="0">
+                        <div class="summary-icon icon-certificates" aria-hidden="true">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                <path d="M16 2v4M8 2v4M3 10h18" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p>Sertifikat</p>
+                            <p class="summary-number" id="total-certificates">0</p>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- Skills Section -->
+                <section class="skills-section card" aria-label="Skills">
+                    <div class="skills-header">
+                        <h3>Skill</h3>
+                        <div class="add-skill-controls">
+                            <input type="text" id="skill-input" placeholder="Enter new skill"
+                                aria-label="New skill name" />
+                            <button id="btn-add-skill" class="btn-add-skill" aria-label="Add Skill">Tambah</button>
+                        </div>
+                    </div>
+                    <p class="skills-subtext" id="skills-subtext">Belum ada skill ditambahkan</p>
+                    <div id="skills-list" aria-live="polite" aria-atomic="true">
+                        Belum ada skill nih—ayo tambahkan biar profilmu makin berkilau ✨!
+                    </div>
+                </section>
+
+            </section>
+
+            <!-- Ranking Display -->
+            <section class="ranking-section card" aria-label="Rankings">
+                <h2>Ranking</h2>
+                <div class="ranking-display" id="ranking-content" aria-live="polite" tabindex="0">
+                    <p>Memuat data peringkat...</p>
+                </div>
+            </section>
+
+            <!-- Add Achievement -->
+            <section class="add-achievement card" aria-label="Add Achievement Form">
+                <h2>Tambah Prestasi</h2>
+                <form id="achievement-form" novalidate>
+                    <label for="achievement-name">Nama Kegiatan</label>
+                    <input type="text" id="achievement-name" name="name" placeholder="e.g., Math Olympiad" />
+
+                    <label for="achievement-date">Tanggal Kegiatan</label>
+                    <input type="date" id="achievement-date" name="date" />
+
+                    <label for="achievement-organizer">Penyelanggara</label>
+                    <input type="text" id="achievement-organizer" name="organizer" placeholder="Organizer name" />
+
+                    <div class="form-group">
+
+                        <label for="achievement-placement">Juara / Medalis</label>
+                        <input type="text" id="achievement-placement" name="placement"
+                            placeholder="e.g., Gold Medal, Piala Bergilir" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="achievement-rank">Ranking & Poin</label>
+                        <select id="achievement-rank" name="rank" required>
+                            <option value="">Juara berapa nih?</option>
+                            <option value="1000">🏆 Juara 1 (1000 pts)</option>
+                            <option value="900">🥈 Juara 2 (900 pts)</option>
+                            <option value="800">🥉 Juara 3 (800 pts)</option>
+                            <option value="700">✨ Harapan 1 (700 pts)</option>
+                            <option value="600">✨ Harapan 2 (600 pts)</option>
+                            <option value="500">✨ Harapan 3 (500 pts)</option>
+                            <option value="400">🎖️ Finalist / Participant (400 pts)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="achievement-level">Kategori/Tingkat</label>
+                        <select id="achievement-level" name="level" required>
+                            <option value="">Pilih Tingkatan Lomba</option>
+                            <option value="500">🌎 International (+500)</option>
+                            <option value="400">🇮🇩 National (+400)</option>
+                            <option value="300">🏛️ Provincial (+300)</option>
+                            <option value="200">🏡 District (+200)</option>
+                            <option value="100">🏫 School/General (+100)</option>
+                        </select>
+                    </div>
+
+                    <label for="certificate-upload">Sertifikat</label>
+                    <input type="file" id="certificate-upload" name="certificate" accept="image/*,.pdf" />
+
+                    <label for="achievement-description">Deskripsi</label>
+                    <textarea id="achievement-description" name="description" rows="3"
+                        placeholder="Describe the achievement..."></textarea>
+
+                    <button type="submit" class="btn btn-primary">Tambah Prestasi</button>
+                </form>
+            </section>
+
+            <!-- Achievement Timeline -->
+            <section class="achievement-timeline card" aria-label="Achievement Timeline">
+                <h2>Achievement Timeline</h2>
+                <p id="achievement-count" class="achievement-count">0 achievements recorded</p>
+                <div id="timeline-list" tabindex="0" aria-live="polite"></div>
+            </section>
+
+            <!-- Badges Section -->
+            <section class="badges-section card" aria-label="Badges">
+                <h2>Badges</h2>
+                <p id="badges-progress" class="badges-progress">0 of 8 badges di dapatkan</p>
+                <div id="badges-list" aria-live="polite" tabindex="0"></div>
+            </section>
+        </section>
+        <!--Rekom jurusan-->
+        <section id="major-recommendation-assistant" style="margin-top: 3rem;">
+            <h2>Masuk jurusan mana?</h2>
+            <p>Tempel prestasimu di bawah ini, nanti kami tebak jurusan yang cocok buatmu!</p>
+            <textarea id="achievements" placeholder="Enter your achievements here…"
+                style="width:100%; height:80px; margin-bottom:0.5rem;"></textarea>
+            <button id="get-recommendation" class="btn btn-primary">Get Recommendation</button>
+            <div id="results" role="region" aria-live="polite" tabindex="0" style="margin-top: 1rem; min-height:60px;">
+            </div>
+        </section>
+    </main>
+
+    <script src="profile.js" defer></script>
+    <!-- Firebase CDN Scripts -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+    <!-- Firebase Configuration -->
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyDVfTQTsJz2wfIHU03bBoKjwxMbHYIS1XE",
+            authDomain: "achievehub-acc8a.firebaseapp.com",
+            projectId: "achievehub-acc8a",
+            storageBucket: "achievehub-acc8a.appspot.com",
+            messagingSenderId: "317384485474",
+            appId: "1:317384485474:web:91719547ab6c770d2bff3b"
+        };
+
+        // Initialize Firebase App, Authentication, and Firestore
+        const app = firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+        const db = firebase.firestore();
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AchieveHub - Temukan Beasiswa</title>
+  <link rel="stylesheet" href="main.css" />
+  <script async src="https://cse.google.com/cse.js?cx=857fcea54711f4b48"></script>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <a href="main.html" class="logo" aria-label="Beranda AchieveHub">
+        <svg width="32" height="32" viewBox="0 0 576 512" fill="white" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true" focusable="false">
+          <rect x="0" y="0" width="32" height="32" fill="#0561FE" rx="6" />
+          <path
+            d="M552 64h-56V40c0-13.3-10.7-24-24-24h-88c-13.3 0-24 10.7-24 24v24H216V40c0-13.3-10.7-24-24-24h-88c-13.3 0-24 10.7-24 24v24H16c-8.8 0-16 7.2-16 16v48c0 53 32 98.9 79.4 116.5C79.2 256.7 88.2 267.3 90 279.3l11.1 84.6c0 .6 0 1.1.1 1.6l-59.5 63.4c-6 6.4-1.7 17.1 7.1 17.1h167.8v8c-10.4 6.7-17.4 18.7-17.4 32.5 0 22 20.8 40 46.5 40h33c25.7 0 46.5-18 46.5-40 0-13.8-7-25.8-17.4-32.5v-8h167.8c8.8 0 13.1-10.7 7.1-17.1L451.9 366.6c.1-.5.1-1.1.1-1.6l11.1-84.6c1.8-12 10.8-22.6 22.6-30.5 47.5-17.6 79.4-63.4 79.4-116.5V80c0-8.8-7.2-16-16-16zm-88-16h40v40h-40V48zM100 165.4C68 150.5 48 117.6 48 80h40v40c0 13.3 10.7 24 24 24h40v21c-15.2 13.7-38.7 18.2-52 20.4zm172-25.5H288v39h-6c-30 0-41.9 40-41.9 40h-23.6c0-8 4.6-26.5 8.3-36.5h-34.2c-30 0-41.9 40-41.9 40H172c0-8 4.6-26.5 8.3-36.5h-34.2c-10.9 0-16.6 5.4-16.6 12.5s6.3 12.5 16.6 12.5h-16.1c-11.7 0-12.5 7.9-12.5 12.5v8.2h104v39h-11.2zM384 320h-192v-40h192v40zM275.1 456H112v-32h163.1c.1 0 .1 32 0 32zm149-40H288v-39h165v32z" />
+        </svg>
+        <span class="logo-text">AchieveHub</span>
+      </a>
+    </div>
+    <nav class="navbar-right" role="navigation" aria-label="Navigasi Utama">
+      <a href="main.html" class="nav-link" title="Kabar Harian">
+        <svg width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+          <path d="M3 13h2v-2H3v2zm4 0h14v-2H7v2zm0 4h10v-2H7v2zm-4 0h2v-2H3v2zm0-10v2h18V7H3zm4-4h10v2H7V3z" />
+        </svg>
+        Kabar Harian
+      </a>
+      <a href="profile.html" class="nav-link active" title="Profil">
+        <svg width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 512 512">
+          <path
+            d="M256 256A128 128 0 1 0 256 0a128 128 0 0 0 0 256zM256 288c-79.5 0-256 39.8-256 119v41a48 48 0 0 0 48 48h416a48 48 0 0 0 48-48v-41c0-79.3-176.5-119-256-119z" />
+        </svg>
+        Profil
+      </a>
+      <button class="nav-link btn-signout" id="signout-btn" title="Keluar" aria-label="Keluar">
+        <svg width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 512 512">
+          <path d="M192 128v-64h128v64h-128zM192 384v64h128v-64h-128zM144 200h224v96H144z" />
+        </svg>
+        Keluar
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <h1>Seputar <span class="highlight">Beasiswa</span></h1>
+      <p class="description">Temukan berbagai peluang pendanaan pendidikan</p>
+      <div class="search-container">
+        <div class="search-title">
+          Cari Informasi 
+        </div>
+    
+      
+        <!-- RESULT BOX -->
+        <div class="gcse-search"></div>
+      </div>
+
+
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending-section">
+      <div class="section-header">
+        <span class="hot-badge">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+            <polyline points="17 6 23 6 23 12" />
+          </svg>
+          SEDANG POPULER
+        </span>
+        <h2 class="section-title">Beasiswa Populer</h2>
+      </div>
+
+      <div class="trending-grid" id="trending-container"></div>
+    </section>
+
+    <!-- Why Section -->
+    <section class="why-section">
+      <h2>Mengapa Memilih AchieveHub?</h2>
+      <p class="why-subtitle">Kami berkomitmen untuk memudahkan pencarian beasiswa bagi semua orang</p>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon blue">
+            <svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </div>
+          <h3>Beasiswa Terverifikasi</h3>
+          <p>Setiap beasiswa telah diperiksa keaslian dan kredibilitasnya</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon pink">
+            <svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </div>
+          <h3>Pencarian Instan</h3>
+          <p>Temukan beasiswa dengan cepat melalui mesin pencarian kami</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon dark">
+            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+          </div>
+          <h3>Cakupan Global</h3>
+          <p>Jelajahi beasiswa internasional dari sumber terpercaya seluruh dunia</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+      <div class="news-header">
+        <span class="news-badge">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <polyline points="12 6 12 12 16 14" />
+          </svg>
+          KABAR TERBARU
+        </span>
+        <h2>Berita Pendidikan Terbaru</h2>
+      </div>
+
+      <div class="news-grid" id="news-container"></div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+      <h2>Kata Mereka</h2>
+      <p class="testimonial-subtitle">Pengalaman nyata dari penerima beasiswa</p>
+
+      <div class="testimonial-card">
+        <span class="quote-icon">"</span>
+
+        <p class="testimonial-text" id="testimonial-text">
+          "Website paling lengkap untuk mencari beasiswa kuliah. Sangat membantu proses
+          pendaftaran saya!"
+        </p>
+
+        <p class="testimonial-author" id="testimonial-author">
+          Siti Nurhaliza
+        </p>
+
+        <p class="testimonial-role" id="testimonial-role">Lulusan Baru</p>
+      </div>
+
+      <div class="testimonial-dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="counter-section">
+      <h2>Pencapaian Kami</h2>
+      <p class="counter-subtitle">Memberikan dampak nyata di dunia pendidikan</p>
+
+      <div class="counter-grid">
+        <div class="counter-box">
+          <div class="counter-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <span class="counter" data-target="1200">0</span>
+          <p>Siswa Terbantu</p>
+        </div>
+
+        <div class="counter-box">
+          <div class="counter-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </div>
+          <span class="counter" data-target="350">0</span>
+          <p>Beasiswa Ditemukan</p>
+        </div>
+
+        <div class="counter-box">
+          <div class="counter-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3" />
+            </svg>
+          </div>
+          <span class="counter" data-target="85">0</span>
+          <p>Universitas Didukung</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+  <script async src="https://cse.google.com/cse.js?cx=857fcea54711f4b48"></script>
+</body>
+
+</html>

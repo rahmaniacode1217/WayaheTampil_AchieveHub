@@ -1,0 +1,142 @@
+[
+  {
+    "major": "Teknik Informatika",
+    "category": "STEM — Indonesia",
+    "keywords": ["coding", "programming", "algoritma", "software", "AI", "machine learning", "hackathon"],
+    "description": "Fokus pada pengembangan perangkat lunak, kecerdasan buatan, algoritma, dan komputasi.",
+    "link": "https://informatika.itb.ac.id"
+  },
+  {
+    "major": "Teknik Elektro",
+    "category": "STEM — Indonesia",
+    "keywords": ["robotik", "elektronika", "sirkuit", "iot", "automation"],
+    "description": "Mempelajari teknologi kelistrikan, elektronika, telekomunikasi, hingga kontrol dan robotika.",
+    "link": "https://ee.ui.ac.id"
+  },
+  {
+    "major": "Teknik Kimia",
+    "category": "STEM — Indonesia",
+    "keywords": ["kimia", "proses industri", "material", "energi", "laboratorium"],
+    "description": "Fokus pada pengolahan bahan baku menjadi produk bernilai melalui reaksi kimia dan proses industri.",
+    "link": "https://chemical.itb.ac.id"
+  },
+  {
+    "major": "Kedokteran",
+    "category": "STEM — Indonesia",
+    "keywords": ["biologi", "olimpiade biologi", "chemistry", "kesehatan", "medis", "penelitian kesehatan"],
+    "description": "Mempelajari ilmu medis, diagnosis, terapi, dan layanan kesehatan.",
+    "link": "https://fk.ui.ac.id"
+  },
+  {
+    "major": "Farmasi",
+    "category": "STEM — Indonesia",
+    "keywords": ["kimia", "obat", "laboratorium", "drug research", "biologi", "biokimia"],
+    "description": "Fokus pada formulasi obat, kimia farmasi, dan pelayanan kefarmasian.",
+    "link": "https://www.farmasi.ugm.ac.id"
+  },
+  {
+    "major": "Hukum",
+    "category": "Sosial & Seni — Indonesia",
+    "keywords": ["debat", "mun", "public speaking", "argumentasi", "writing", "menulis"],
+    "description": "Mempelajari sistem hukum, regulasi, advokasi, dan penalaran kritis.",
+    "link": "https://law.ui.ac.id"
+  },
+  {
+    "major": "Psikologi",
+    "category": "Sosial & Seni — Indonesia",
+    "keywords": ["konseling", "human behavior", "riset", "komunikasi"],
+    "description": "Mempelajari perilaku manusia, emosi, kognisi, dan proses mental.",
+    "link": "https://www.psikologi.ugm.ac.id"
+  },
+  {
+    "major": "Ilmu Komunikasi",
+    "category": "Sosial & Seni — Indonesia",
+    "keywords": ["menulis", "public speaking", "content", "media", "jurnalisme"],
+    "description": "Fokus pada media, komunikasi publik, digital content, hingga strategi komunikasi.",
+    "link": "https://fikom.unpad.ac.id"
+  },
+  {
+    "major": "Desain Komunikasi Visual (DKV)",
+    "category": "Sosial & Seni — Indonesia",
+    "keywords": ["poster", "illustration", "graphic design", "branding"],
+    "description": "Menggabungkan seni visual dan komunikasi dalam bentuk media digital dan cetak.",
+    "link": "https://fsrd.itb.ac.id"
+  },
+  {
+    "major": "Sastra Inggris",
+    "category": "Sosial & Seni — Indonesia",
+    "keywords": ["writing", "essay", "debate", "linguistik"],
+    "description": "Mempelajari bahasa Inggris, sastra, linguistik, dan budaya.",
+    "link": "https://www.fib.ui.ac.id"
+  },
+  {
+    "major": "Computer Science",
+    "category": "STEM — International",
+    "keywords": ["coding", "cs", "software engineering", "ai", "research"],
+    "description": "A rigorous study of computation, algorithms, software, and artificial intelligence.",
+    "link": "https://www.cs.mit.edu"
+  },
+  {
+    "major": "Biomedical Engineering",
+    "category": "STEM — International",
+    "keywords": ["biology", "engineering", "biotech", "medical research"],
+    "description": "Combines engineering principles with medical and biological sciences.",
+    "link": "https://bme.stanford.edu"
+  },
+  {
+    "major": "Mechanical Engineering",
+    "category": "STEM — International",
+    "keywords": ["robotics", "mechanics", "design", "energy systems"],
+    "description": "Focuses on machines, mechanical systems, robotics, and manufacturing.",
+    "link": "https://me.stanford.edu"
+  },
+  {
+    "major": "Biotechnology",
+    "category": "STEM — International",
+    "keywords": ["biology", "genetics", "lab research", "bioengineering"],
+    "description": "Covers genetic engineering, molecular biology, and applied biotech.",
+    "link": "https://www.ox.ac.uk/admissions/undergraduate/courses/biomedical-sciences"
+  },
+  {
+    "major": "Environmental Science",
+    "category": "STEM — International",
+    "keywords": ["environment", "climate", "sustainability", "ecology"],
+    "description": "Studies the environment, climate change, and sustainable solutions.",
+    "link": "https://earth.stanford.edu"
+  },
+  {
+    "major": "International Relations",
+    "category": "Sosial & Seni — International",
+    "keywords": ["mun", "diplomacy", "global issues", "politics"],
+    "description": "Studies global politics, diplomacy, foreign policy, and international systems.",
+    "link": "https://www.lse.ac.uk/study-at-lse/Undergraduate/Degree-programmes-2024/BSc-International-Relations"
+  },
+  {
+    "major": "Psychology",
+    "category": "Sosial & Seni — International",
+    "keywords": ["behavior", "cognition", "neuroscience", "research"],
+    "description": "Understanding the human mind, cognition, and behavior.",
+    "link": "https://psychology.harvard.edu"
+  },
+  {
+    "major": "Sociology",
+    "category": "Sosial & Seni — International",
+    "keywords": ["society", "culture", "research", "analysis"],
+    "description": "Study of social structures, human behavior, and communities.",
+    "link": "https://sociology.stanford.edu"
+  },
+  {
+    "major": "Visual Arts",
+    "category": "Sosial & Seni — International",
+    "keywords": ["art", "illustration", "design", "creative"],
+    "description": "Explores creative expression through various visual media.",
+    "link": "https://arts.columbia.edu"
+  },
+  {
+    "major": "Media Studies",
+    "category": "Sosial & Seni — International",
+    "keywords": ["media", "communication", "film", "digital culture"],
+    "description": "Focuses on digital media, communication theory, and media production.",
+    "link": "https://www.ucberkeley.edu/academics/media-studies"
+  }
+]

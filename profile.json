@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "name": "Aurelia S.",
+    "school": "SMA Negeri 3 Bandung",
+    "bio": "Passionate about science competitions, UI/UX design, and youth leadership.",
+    "photo": "",
+    "points": 4300,
+    "achievements": [
+      {
+        "name": "Gold Medal National Science Olympiad",
+        "date": "2024-05-15",
+        "organizer": "Kemendikbud",
+        "placement": "Juara 1",
+        "level": 1000,
+        "description": "Winning the biology category at the national level."
+      },
+      {
+        "name": "Best UI/UX Design",
+        "date": "2024-03-10",
+        "organizer": "Hackathon Indo",
+        "placement": "Juara 1 (Best Category)",
+        "level": 1000,
+        "description": "Redesigned a learning management system for remote areas."
+      },
+      {
+        "name": "Youth Leadership Summit Delegate",
+        "date": "2023-11-20",
+        "organizer": "ASEAN Youth",
+        "placement": "Participant",
+        "level": 400,
+        "description": "Representing West Java in regional leadership forum."
+      },
+      {
+        "name": "Silver Medal Poster Competition",
+        "date": "2023-08-17",
+        "organizer": "ITB",
+        "placement": "Juara 2",
+        "level": 900,
+        "description": "Scientific poster regarding renewable energy."
+      },
+      {
+        "name": "School Ambassador",
+        "date": "2023-01-10",
+        "organizer": "SMA Negeri 3 Bandung",
+        "placement": "Juara 1",
+        "level": 1000,
+        "description": "Selected as the student representative for external affairs."
+      }
+    ],
+    "certificates": 5,
+    "skills": ["UI/UX", "Public Speaking", "Design Thinking", "Biology", "Figma"],
+    "email": "aurelia@school.id",
+    "password": "123"
+  },
+  {
+    "id": 2,
+    "name": "Dimas Pratama",
+    "school": "SMK Telkom Malang",
+    "bio": "Tech enthusiast. Currently learning frontend development and robotics.",
+    "photo": "",
+    "points": 5000,
+    "achievements": [
+      {
+        "name": "LKS Web Technologies",
+        "date": "2024-06-20",
+        "organizer": "Provinsi Jawa Timur",
+        "placement": "Juara 1",
+        "level": 1000,
+        "description": "Created a full-stack e-commerce web application."
+      },
+      {
+        "name": "National Robotics Contest (KRI)",
+        "date": "2024-04-12",
+        "organizer": "Puspresnas",
+        "placement": "Finalist",
+        "level": 400,
+        "description": "Participated in the Fire Fighting Robot category."
+      },
+      {
+        "name": "Hackfest Indonesia",
+        "date": "2023-12-05",
+        "organizer": "Google DSC",
+        "placement": "Harapan 3",
+        "level": 500,
+        "description": "Developed an AI-based trash sorting app."
+      },
+      {
+        "name": "Python Coding Challenge",
+        "date": "2023-10-10",
+        "organizer": "Dicoding",
+        "placement": "Juara 1",
+        "level": 1000,
+        "description": "Solved complex algorithmic problems efficiently."
+      },
+      {
+        "name": "Best Rookie Programmer",
+        "date": "2023-05-02",
+        "organizer": "SMK Telkom",
+        "placement": "Harapan 1",
+        "level": 700,
+        "description": "Awarded for rapid learning progress in Grade 10."
+      },
+      {
+        "name": "IoT Innovation Grant",
+        "date": "2023-02-15",
+        "organizer": "Telkom Indonesia",
+        "placement": "Juara 1 (Grantee)",
+        "level": 1000,
+        "description": "Received funding for Smart Home prototype."
+      },
+      {
+        "name": "Cyber Security Seminar",
+        "date": "2022-11-11",
+        "organizer": "Kominfo",
+        "placement": "Participant",
+        "level": 400,
+        "description": "Active participant in national security awareness."
+      }
+    ],
+    "certificates": 7,
+    "skills": ["JavaScript", "Robotics", "React", "Python", "C++", "IoT"],
+    "email": "dimas@school.id",
+    "password": "123"
+  },
+  {
+    "id": 3,
+    "name": "Nadia Putri",
+    "school": "SMA Negeri 1 Yogyakarta",
+    "bio": "Debater and writer. Interested in international relations and competitions.",
+    "photo": "",
+    "points": 3200,
+    "achievements": [
+      {
+        "name": "National Schools Debating Championship",
+        "date": "2024-05-01",
+        "organizer": "Kemendikbud",
+        "placement": "Harapan 3 (Quarter Finalist)",
+        "level": 500,
+        "description": "Represented DIY province in national debate."
+      },
+      {
+        "name": "Model United Nations (MUN)",
+        "date": "2024-02-14",
+        "organizer": "UGM",
+        "placement": "Juara 2 (Best Position Paper)",
+        "level": 900,
+        "description": "Delegate of France in WHO council."
+      },
+      {
+        "name": "National Essay Competition",
+        "date": "2023-12-22",
+        "organizer": "UI",
+        "placement": "Juara 3",
+        "level": 800,
+        "description": "Essay regarding international law and human rights."
+      },
+      {
+        "name": "English Speech Contest",
+        "date": "2023-08-10",
+        "organizer": "Local Government",
+        "placement": "Juara 1",
+        "level": 1000,
+        "description": "Topic: Youth role in digital era."
+      }
+    ],
+    "certificates": 4,
+    "skills": ["Debate", "Writing", "Research", "Public Speaking", "English"],
+    "email": "nadia@school.id",
+    "password": "123"
+  }
+]

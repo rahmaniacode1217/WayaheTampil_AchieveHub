@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AchieveHub - Sign In / Sign Up</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="container">
+        <section class="auth-card" id="auth-card">
+            <div class="logo-container" aria-label="AchieveHub Logo">
+                <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="48" height="48"
+                    viewBox="0 0 576 512" fill="#0561FE">
+                    <path
+                        d="M552 64h-56V40c0-13.3-10.7-24-24-24h-88c-13.3 0-24 10.7-24 24v24H216V40c0-13.3-10.7-24-24-24h-88c-13.3 0-24 10.7-24 24v24H16c-8.8 0-16 7.2-16 16v48c0 53 32 98.9 79.4 116.5C79.2 256.7 88.2 267.3 90 279.3l11.1 84.6c0 .6 0 1.1.1 1.6l-59.5 63.4c-6 6.4-1.7 17.1 7.1 17.1h167.8v8c-10.4 6.7-17.4 18.7-17.4 32.5 0 22 20.8 40 46.5 40h33c25.7 0 46.5-18 46.5-40 0-13.8-7-25.8-17.4-32.5v-8h167.8c8.8 0 13.1-10.7 7.1-17.1L451.9 366.6c.1-.5.1-1.1.1-1.6l11.1-84.6c1.8-12 10.8-22.6 22.6-30.5 47.5-17.6 79.4-63.4 79.4-116.5V80c0-8.8-7.2-16-16-16zm-88-16h40v40h-40V48zM100 165.4C68 150.5 48 117.6 48 80h40v40c0 13.3 10.7 24 24 24h40v21c-15.2 13.7-38.7 18.2-52 20.4zm172-25.5H288v39h-6c-30 0-41.9 40-41.9 40h-23.6c0-8 4.6-26.5 8.3-36.5h-34.2c-30 0-41.9 40-41.9 40H172c0-8 4.6-26.5 8.3-36.5h-34.2c-10.9 0-16.6 5.4-16.6 12.5s6.3 12.5 16.6 12.5h-16.1c-11.7 0-12.5 7.9-12.5 12.5v8.2h104v39h-11.2zM384 320h-192v-40h192v40zM275.1 456H112v-32h163.1c.1 0 .1 32 0 32zm149-40H288v-39h165v32z" />
+                </svg>
+            </div>
+
+            <!-- Sign In form -->
+            <form id="sign-in-form" class="auth-form active" novalidate>
+                <h1>AchieveHub</h1>
+                <p class="subheading">Selamat datang, kembali 🥰</p>
+
+                <label for="signin-email">Email</label>
+                <input type="email" id="signin-email" name="email" placeholder="Enter your email" required
+                    autocomplete="username" />
+
+                <label for="signin-password">Password</label>
+                <input type="password" id="signin-password" name="password" placeholder="Enter your password" required
+                    autocomplete="current-password" />
+
+                <button type="submit" class="btn-primary">Sign In</button>
+
+                <p class="switch-text">
+                    Don't have an account?
+                    <a href="#" id="show-sign-up">Sign Up</a>
+                </p>
+            </form>
+
+            <!-- Sign Up form -->
+            <form id="sign-up-form" class="auth-form" novalidate>
+                <h1>AchieveHub</h1>
+                <p class="subheading">Buat akun untuk memulai perjalanmu✌️!</p>
+
+                <label for="signup-name">Nama Lengkap</label>
+                <input type="text" id="signup-name" name="fullname" placeholder="Enter your full name" required
+                    autocomplete="name" />
+
+                <label for="signup-province">Provinsi</label>
+                <input type="text" id="signup-province" required placeholder="e.g., East Java" />
+
+                <label for="signup-regency">Kota/Kabupaten</label>
+                <input type="text" id="signup-regency" required placeholder="e.g., Malang" />
+
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" name="email" placeholder="Enter your email" required
+                    autocomplete="email" />
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" name="password" placeholder="Enter your password" required
+                    autocomplete="new-password" />
+
+                <button type="submit" class="btn-primary">Sign Up</button>
+
+                <p class="switch-text">
+                    Already have an account?
+                    <a href="#" id="show-sign-in">Sign In</a>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Firebase CDN Scripts (v9/v10) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+    <!-- Firebase Configuration Placeholder -->
+    <!-- Firebase Configuration -->
+    <!-- Firebase Configuration -->
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyDVfTQTsJz2wfIHU03bBoKjwxMbHYIS1XE",
+            authDomain: "achievehub-acc8a.firebaseapp.com",
+            projectId: "achievehub-acc8a",
+            storageBucket: "achievehub-acc8a.firebasestorage.app",
+            messagingSenderId: "317384485474",
+            appId: "1:317384485474:web:91719547ab6c770d2bff3b"
+        };
+
+        // Initialize Firebase App and Authentication
+        const app = firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+        const db = firebase.firestore();
+    </script>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
